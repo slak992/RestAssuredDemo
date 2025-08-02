@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="18.358" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-08-02T07:01:20.746525500Z">
+<testcase classname="Validate Google Plcae API" name="Verify whether user able to add place using addPlaceAPI - #1.1" time="7.459">
+<system-out><![CDATA[
+Given addPlaceAPI payload with "Frontline house", "29, side layout, cohen 00" and "French-IN".passed
+When user send "addPlaceAPI" request using "post" http method...............passed
+Then "addPlaceAPI" response code should be 200..............................passed
+And "addPlaceAPI" response "status" should be "OK"..........................passed
+And "addPlaceAPI" response "scope" should be "APP"..........................passed
+And "name" should match with "getPlaceAPI" request..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Google Plcae API" name="Verify whether user able to add place using addPlaceAPI - #1.2" time="3.873">
+<system-out><![CDATA[
+Given addPlaceAPI payload with "Backline house", "30, side layout, cohen 00" and "English".passed
+When user send "addPlaceAPI" request using "post" http method...............passed
+Then "addPlaceAPI" response code should be 200..............................passed
+And "addPlaceAPI" response "status" should be "OK"..........................passed
+And "addPlaceAPI" response "scope" should be "APP"..........................passed
+And "name" should match with "getPlaceAPI" request..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="Validate Google Plcae API" name="Verify whether user able to delete place using deletePlaceAPI" time="6.454">
+<system-out><![CDATA[
+When user send "deletePlaceAPI" request using "delete" http method..........passed
+Then "deletePlaceAPI" response code should be 200...........................passed
+And "deletePlaceAPI" response "status" should be "OK".......................passed
+]]></system-out>
+</testcase>
+</testsuite>
